@@ -1,0 +1,1 @@
+from rest_framework.views import APIView\nfrom rest_framework.response import Response\nfrom rest_framework.permissions import IsAuthenticated\n\nclass PlaceholderView(APIView):\n    permission_classes = [IsAuthenticated]\n    def get(self, request):\n        return Response({'message': 'Placeholder for payments endpoint.'})
