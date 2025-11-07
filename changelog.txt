@@ -1,0 +1,6 @@
+## This file is to document changes made in more detail, and for easier tracking. Please highlight the changes made, to act as a reference in the event f omission from commit messages.
+
+Added  CorsHeaders to manage resource sharing between the two ports used for this project.
+Changes found here: 
+    requirements.txt, ln 9
+    settings.py ln 42, 72,73, 198-201

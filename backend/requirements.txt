@@ -6,4 +6,5 @@ django-environ
 firebase-admin
 requests
 openai
+django-cors-headers
 
